@@ -1,0 +1,20 @@
+name: road data run (public repo, free)
+on:
+  push:
+    paths: ['run.json']
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        env:
+          MAPILLARY_TOKEN: ${{ secrets.MAPILLARY_TOKEN }}
+        run: |
+          mkdir -p /tmp/out
+          M=$(python3 -c "import json;print(json.load(open('run.json'))['mode'])")
+          bash -x "modes/$M.sh" 2>&1 | tail -400 > /tmp/out/run.log || true
+          R=$(python3 -c "import json;print(json.load(open('run.json'))['revision'])")
+          cd /tmp/out && git init -q && git checkout -q -b report-$R && git add -A && git -c user.name=bot -c user.email=bot@local commit -qm "report $R" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" report-$R
