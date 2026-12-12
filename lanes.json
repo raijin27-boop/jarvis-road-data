@@ -1,0 +1,758 @@
+[
+{
+"edge": 524252,
+"fwd": true,
+"osm": "left;through|through|through|through|through|through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 3456885,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 3456915,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 3456916,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 3456917,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 3456918,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 3456919,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 3456920,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 3456921,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 3456922,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 3456923,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 3456924,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 5184192,
+"fwd": true,
+"osm": "left;through|through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 5205204,
+"fwd": true,
+"osm": "left|left;through|through|through|through;right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 5219917,
+"fwd": true,
+"osm": "through|through|through|through;right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 5219918,
+"fwd": true,
+"osm": "through|through|through|through;right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 5235835,
+"fwd": true,
+"osm": "left|left;through|through|through|through|through|through;right|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 5260282,
+"fwd": true,
+"osm": "left|left;slight_left|slight_left|through;right|right|right|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 6911792,
+"fwd": true,
+"osm": "left|through|through",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 7731720,
+"fwd": true,
+"osm": "slight_left|slight_left|slight_left",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 7731721,
+"fwd": true,
+"osm": "slight_left|slight_left|slight_left",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 7932702,
+"fwd": true,
+"osm": "left;through|through|through;right|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 7932703,
+"fwd": true,
+"osm": "left;through|through|through;right|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 7932704,
+"fwd": true,
+"osm": "left;through|through|through;right|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 7932708,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 7932718,
+"fwd": true,
+"osm": "through|through|through|through;right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 7932719,
+"fwd": true,
+"osm": "through|through|through|through;right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 7932722,
+"fwd": true,
+"osm": "left;through|through",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8539183,
+"fwd": true,
+"osm": "left|through|through",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8539184,
+"fwd": true,
+"osm": "left|through|through",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756564,
+"fwd": true,
+"osm": "left;through|through|through;right|right|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756565,
+"fwd": true,
+"osm": "left;through|through|through|through|through",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756583,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756584,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756585,
+"fwd": false,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756589,
+"fwd": false,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756600,
+"fwd": true,
+"osm": "left;through|through|through;right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756601,
+"fwd": true,
+"osm": "left;through|through|through;right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756602,
+"fwd": true,
+"osm": "left;through|through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756603,
+"fwd": true,
+"osm": "left;through|through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756610,
+"fwd": true,
+"osm": "left;through|through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756611,
+"fwd": true,
+"osm": "left;through|through|through",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756615,
+"fwd": true,
+"osm": "left;through|through|through|through",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756619,
+"fwd": true,
+"osm": "left;through|through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756620,
+"fwd": true,
+"osm": "left;through|through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756622,
+"fwd": true,
+"osm": "through|through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756624,
+"fwd": true,
+"osm": "through|through|through;right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756625,
+"fwd": true,
+"osm": "left;through|through|through|through",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756626,
+"fwd": true,
+"osm": "left;through|through|through|through",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756627,
+"fwd": true,
+"osm": "none|none|none|merge_to_left",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756628,
+"fwd": true,
+"osm": "through|through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756629,
+"fwd": true,
+"osm": "through|through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8756630,
+"fwd": true,
+"osm": "through|through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8781139,
+"fwd": true,
+"osm": "left|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 8781140,
+"fwd": true,
+"osm": "left|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9063171,
+"fwd": true,
+"osm": "through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9063172,
+"fwd": true,
+"osm": "through|right",
+"seq": "through|left",
+"photos": 3
+},
+{
+"edge": 9063173,
+"fwd": true,
+"osm": "through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9063174,
+"fwd": true,
+"osm": "through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9282011,
+"fwd": true,
+"osm": "left|through",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9282012,
+"fwd": true,
+"osm": "left|through",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9316150,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9316151,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9316152,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9316153,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9316154,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9553043,
+"fwd": true,
+"osm": "left|through",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9559583,
+"fwd": true,
+"osm": "through|through|slight_right;right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9664114,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9664115,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9664459,
+"fwd": true,
+"osm": "through|through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9664460,
+"fwd": true,
+"osm": "left;through|through|through|through|through",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9664465,
+"fwd": true,
+"osm": "left|through|through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9664770,
+"fwd": true,
+"osm": "left|left;through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9672317,
+"fwd": false,
+"osm": "left|left|through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9679583,
+"fwd": true,
+"osm": "left|through",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9679584,
+"fwd": true,
+"osm": "left|through",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9679659,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733194,
+"fwd": true,
+"osm": "through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733195,
+"fwd": true,
+"osm": "through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733196,
+"fwd": true,
+"osm": "through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733197,
+"fwd": true,
+"osm": "through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733268,
+"fwd": true,
+"osm": "left|through",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733269,
+"fwd": true,
+"osm": "left|through",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733652,
+"fwd": true,
+"osm": "through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733653,
+"fwd": true,
+"osm": "through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733654,
+"fwd": true,
+"osm": "through|right",
+"seq": "right|through",
+"photos": 1
+},
+{
+"edge": 9733655,
+"fwd": true,
+"osm": "through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733657,
+"fwd": true,
+"osm": "through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733658,
+"fwd": true,
+"osm": "through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733659,
+"fwd": true,
+"osm": "through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733660,
+"fwd": true,
+"osm": "through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733661,
+"fwd": true,
+"osm": "through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733662,
+"fwd": true,
+"osm": "through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733665,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733738,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733739,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733743,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733744,
+"fwd": true,
+"osm": "through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 9733745,
+"fwd": true,
+"osm": "through|right",
+"seq": "through|left",
+"photos": 2
+},
+{
+"edge": 9733746,
+"fwd": true,
+"osm": "through|right",
+"seq": "through|left",
+"photos": 1
+},
+{
+"edge": 9733747,
+"fwd": true,
+"osm": "through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 10052374,
+"fwd": true,
+"osm": "left;through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 10550881,
+"fwd": true,
+"osm": "through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 10550882,
+"fwd": true,
+"osm": "through|through|right",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 10552949,
+"fwd": true,
+"osm": "left|left",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 10552950,
+"fwd": true,
+"osm": "left|left",
+"seq": null,
+"photos": 0
+},
+{
+"edge": 10595355,
+"fwd": true,
+"osm": "left|through|through|right",
+"seq": null,
+"photos": 0
+}
+]
